@@ -4,7 +4,7 @@
     <link rel="icon" >
 
     <link rel="stylesheet" href="builder.css">
-    <meta http-equiv="refresh" content="10">
+    
 </head>
 <body>
     <header>
@@ -17,9 +17,17 @@
             </div>
             <div id="sidebarResize"></div>
         </div>
-        <div id="container">
+        <div style="height: 100%;
+                    flex: 1;
+
+                    padding: 1rem;
+                    border-radius: 4px;
+                    box-sizing: border-box;
+                    overflow: hidden;
+                    overflow-y: scroll;"><div id="container">
             
-        </div>
+        </div></div>
+        
     </main>
     <script type="module" src="builder.js"></script>
 </body>

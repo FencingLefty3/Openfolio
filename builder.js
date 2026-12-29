@@ -30,3 +30,73 @@ resizer.addEventListener('mousedown', (e) => {
 })
 
 //nav > load//
+
+const sidebarItems = $('sidebarItems')
+const itemContainer = $('container')
+
+const sheet = ('style').sheet;
+const hostRule = [...sheet.cssRules].find(r => r.selectorText === ':host');
+
+const shadow = itemContainer.attachShadow({ mode: 'open' });
+shadow.innerHTML = `
+  <style id="style">
+    :host {
+      all: initial; 
+      display: block;
+    }
+  </style>      
+`
+/*
+      --color1:  ;
+      --color2:  ;
+      --bg1:     ;
+      --bg2:     ;
+      --main:    ;
+      --2nd:     ;
+*/
+
+async function addItem(category, variantName) {
+    const data = await fetch('snippet.json')
+    const blocks = await data.json()
+
+    const block = blocks[category][variantName]
+    const code = block.Code
+
+    const item = document.createElement('div')
+    item.innerHTML = code
+    //item.style.all = 'revert'
+
+    shadow.append(item)
+}
+
+async function loadJson() {
+    const data = await fetch('snippet.json')
+    const blocks = await data.json()
+
+    for (const [category, variants] of Object.entries(blocks)) {
+        const header = document.createElement("h3")
+        header.textContent = category
+        header.className = 'ListHeader'
+        
+        const contents = document.createElement('div')
+        contents.id = `${category}-items`
+
+
+        for (const [variantName, details] of Object.entries(variants)) {
+            const div = document.createElement('div')
+            div.id = `${category}.${variantName}`
+            div.className = 'ItemContainer'
+
+            const name = document.createElement('p')
+            name.classList = 'ItemStrong'
+            name.textContent = variantName
+
+            div.append(name)
+            div.addEventListener('click', () => addItem(category, variantName))
+            contents.append(div)
+        }
+        sidebarItems.append(header, contents)
+    }
+}
+
+loadJson()
