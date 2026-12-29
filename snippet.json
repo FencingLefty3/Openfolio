@@ -1,10 +1,10 @@
 {
   "Headder": {
     "Basic": {
-      "Code": "<headder>"
+      "Code": "<header style=\"display: flex; flex-direction: row; justify-content: space-between; align-items: center;\"><div style=\"display: flex; flex-direction: row; gap: 1rem;\"><h1>Icon</h1><h1>Test</h1></div><nav style=\"display: flex; flex-direction: row; gap: 1rem;\"><a>Home</a><a>About</a></nav></header> "
     },
     "Modern": {
-      "Code": "<headder>"
+      "Code": "<header style=\"display: flex; flex-direction: row; justify-content: space-between; align-items: center;\"><div style=\"display: flex; flex-direction: row; gap: 1rem;\"><h1>Icon</h1></div><nav style=\"display: flex; flex-direction: row; gap: 1rem;\"><a>Home</a><a>About</a></nav></header> "
     }
   }
 }
