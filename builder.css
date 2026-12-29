@@ -1,0 +1,66 @@
+:root {
+    font-family: "Public Sans Web", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    color: var(--color);
+    --color: #cccccc;
+    --color2: #cfc8bc;
+    --primary-color: #E0472B;
+    --secondary-color: #B93520;
+    --nav-color: #333333;
+    --bg-color: #1e1e1e;
+    --seccondary-bg-color: #252526;
+}
+body {
+    background: var(--bg-color);
+    padding: 0;
+    margin: 0;
+
+    height: 100dvh;
+}
+main {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: row;
+}
+header {
+    background: var(--nav-color);
+
+    width: 100%;
+    height: 10%;
+}
+h1, h2, h3 {
+    font-family: "Playfair Display", Georgia, serif;
+}
+button, label, nav {
+    font-family: "Libre Franklin", Arial, sans-serif;
+}
+a { color: var(--secondary-color); }
+#sidebar {
+    height: 100%;
+    width: 50%;
+
+    position: relative;
+
+    box-shadow: 8px 0px 24px rgb(0 0 0 / 0.28);
+    background: var(--seccondary-bg-color);
+}
+#sidebarResize {
+    position:  absolute;
+    top: 0;
+    right: 0;
+
+    width: 6px;
+    height: 100%;
+    cursor: ew-resize;
+}
+#sidebarResize:hover {
+    background: var(--primary-color);
+    opacity: 0.6;
+}
+#container {
+    height: 100%;
+    flex: 1;
+
+    background: var(--bg-color);
+}
