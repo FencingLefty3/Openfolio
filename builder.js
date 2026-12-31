@@ -34,8 +34,7 @@ resizer.addEventListener('mousedown', (e) => {
 const sidebarItems = $('sidebarItems')
 const itemContainer = $('container')
 
-const sheet = ('style').sheet;
-const hostRule = [...sheet.cssRules].find(r => r.selectorText === ':host');
+
 
 const shadow = itemContainer.attachShadow({ mode: 'open' });
 shadow.innerHTML = `
@@ -46,6 +45,9 @@ shadow.innerHTML = `
     }
   </style>      
 `
+
+const sheet = shadow.getElementById('style').sheet;
+const hostRule = [...sheet.cssRules].find(r => r.selectorText === ':host');
 /*
       --color1:  ;
       --color2:  ;

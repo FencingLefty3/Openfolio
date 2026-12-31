@@ -2,7 +2,7 @@
     --color: #c6c6c8;
     --color2: #bab9b7;
     --color3: #686869;
-    --primary-color: #E0472B;
+    --primary-color: #527eae;
     --secondary-color: #B93520;
     --nav-color: #333333;
     --bg-color: #1e1e1e;
@@ -15,11 +15,16 @@ body {
     padding: 0;
     margin: 0;
 
+    display: flex;
+    flex-direction: column;
     height: 100dvh;
+    overflow: hidden;
 }
 main {
     width: 100%;
-    height: 100%;
+    flex: 1;
+    min-height: 0;
+    overflow: hidden;
 
     display: flex;
     flex-direction: row;
@@ -36,12 +41,17 @@ h1, h2, h3, h4 {
 button, label, nav {
     font-family: "Libre Franklin", Arial, sans-serif;
 }
-a { color: var(--secondary-color); }
+a { color: var(--primary-color); text-decoration: none; opacity: 0.6; }
+
+a:hover { opacity: 1; }
+
 #sidebar {
     height: 100%;
     width: 50%;
 
+    min-height: 0;
     position: relative;
+    overflow-y: auto;
 
     box-shadow: 8px 0px 24px rgb(0 0 0 / 0.28);
     background: var(--seccondary-bg-color);
@@ -57,10 +67,22 @@ a { color: var(--secondary-color); }
 }
 #sidebarResize:hover {
     background: var(--primary-color);
-    opacity: 0.6;
+    
+}
+#sidebarItems {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+}
+.contentPane {
+    flex: 1; 
+    min-height: 0; 
+    padding: 1rem; 
+    box-sizing: border-box; 
+    overflow-y: auto;
 }
 #container {
-    height: 100%;
+    min-height: 100%;
     width: 100%;
 
     box-sizing: border-box;
