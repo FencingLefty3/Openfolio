@@ -9,7 +9,7 @@
     --seccondary-bg-color: #252526;
 }
 body {
-    color: var(--color);
+    /* color: var(--color); */
     font-family: "Public Sans Web", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
     background: var(--bg-color);
     padding: 0;
@@ -44,6 +44,19 @@ button, label, nav {
 a { color: var(--primary-color); text-decoration: none; opacity: 0.6; }
 
 a:hover { opacity: 1; }
+
+input[type="color"] {
+    background: none;
+    border: none;
+    outline: none;
+
+    position: absolute;
+    top: 0;
+    right: 0;
+
+    width: 10%;
+    height: 100%;
+}
 
 #sidebar {
     height: 100%;
@@ -87,7 +100,7 @@ a:hover { opacity: 1; }
 
     box-sizing: border-box;
 
-    background: white;
+    background: var(--bg)
 }
 .ListHeader {
     margin: 1rem 0.8rem;
@@ -98,9 +111,19 @@ a:hover { opacity: 1; }
     font-family: "Public Sans Web", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol"; 
 }
 .ItemContainer {
+    width: calc(100% - 4rem);
+    height: 1.2rem;
+    
+    position: relative;
+
     margin: 0 2rem;
     padding: 4px 8px;
     border-radius: 4px;
+
+    display:  flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
 
     color: var(--color3);
 }

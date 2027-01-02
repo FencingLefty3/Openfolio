@@ -12,14 +12,54 @@
     </header>
     <main>
         <div id="sidebar">
-            <div style="display: flex;flex-direction: row;gap: 1rem;margin: 1rem 0.8rem;"><a href="">Style</a><a href="">Items</a></div>
+            <div style="display: flex;flex-direction: row;gap: 1rem;margin: 1rem 0.8rem;"><a href="">Sections</a><a href="">Add</a></div>
+            <div id="sidebarStyle">
+            <h3 class="ListHeader">Style</h3>
+                <div id="styleItems">
+                    <div class="ItemContainer">
+                        <p class="ItemStrong">Background</p>
+                        <input type="color" value="#ffffff" class="ItemStrong">
+                    </div>
+                    <div style="background: #2b2b2c;" class="ItemContainer">
+                        <p class="ItemStrong">Navigation</p>
+                        <input type="color" value="#dddddd" class="ItemStrong">
+                    </div>
+                    <div class="ItemContainer">
+                        <p class="ItemStrong">Text 1</p>
+                        <input type="color" value="#000000" class="ItemStrong">
+                    </div>
+                    <div style="background: #2b2b2c;" class="ItemContainer">
+                        <p class="ItemStrong">Text 2</p>
+                        <input type="color" value="#1f1f1f" class="ItemStrong">
+                    </div>
+                    <div class="ItemContainer">
+                        <p class="ItemStrong">Primary Color</p>
+                        <input type="color" value="#527eae" class="ItemStrong">
+                    </div>
+                    <div style="background: #2b2b2c;" class="ItemContainer">
+                        <p class="ItemStrong">secondary Color</p>
+                        <input type="color" value="#B93520" class="ItemStrong">
+                    </div>
+                    <div class="ItemContainer">
+                        
+                    </div>
+                    <div style="background: #2b2b2c;" class="ItemContainer">
+                        <p class="ItemStrong">Font</p>
+                        <select>
+                            <option value="Arial, sans-serif">Arial (Sans-Serif)</option>
+                            <option value="Arial, sans-serif">Arial (Sans-Serif)</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <div id="StyleItems"></div>
             <div id="sidebarItems">
 
             </div>
             <div id="sidebarResize"></div>
         </div>
         <div class="contentPane">
-            <div style="display: flex;flex-direction: row;gap: 1rem;margin-bottom: 0.4rem;"><a href="">Raw</a><a href="">Preview</a></div>
+            <div style="display: flex;flex-direction: row;gap: 1rem;margin-bottom: 0.4rem;"><a href="">Editor</a><a href="">Preview</a></div>
             <div id="container">
             
             </div>
@@ -28,3 +68,4 @@
     </main>
     <script type="module" src="builder.js"></script>
 </body>
+

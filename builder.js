@@ -42,6 +42,16 @@ shadow.innerHTML = `
     :host {
       all: initial; 
       display: block;
+
+      background: var(--bg);
+      color:      var(--text1);
+
+      --bg:    ;
+      --nav:   ;
+      --text1: ;
+      --text2: ;
+      --1st:   ;
+      --2nd:   ;
     }
   </style>      
 `
@@ -56,6 +66,26 @@ const hostRule = [...sheet.cssRules].find(r => r.selectorText === ':host');
       --main:    ;
       --2nd:     ;
 */
+
+const parent = document.getElementById('styleItems');
+parent.querySelectorAll('input').forEach((input) => {
+  input.addEventListener('change', () => changeStyle());
+});
+
+function styleItems() {
+    const parent = $('styleItems')
+    return [...parent.querySelectorAll('input')].map(input => input.value)
+}
+
+function changeStyle() {
+  const values = styleItems();
+  const vars = ['--bg', '--nav', '--text1', '--text2', '--1st', '--2nd'];
+  
+  vars.forEach((name, i) => {
+    hostRule.style.setProperty(name, values[i]);
+  });
+}
+
 
 async function addItem(category, variantName) {
     const data = await fetch('snippet.json')
@@ -102,3 +132,4 @@ async function loadJson() {
 }
 
 loadJson()
+changeStyle()

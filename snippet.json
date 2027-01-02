@@ -1,10 +1,10 @@
 {
   "Header": {
     "Basic": {
-      "Code": "<header style=\"display: flex; flex-direction: row; padding: 8px; box-sizing: border-box; justify-content: space-between; align-items: center;\"><div style=\"display: flex; flex-direction: row; gap: 1rem;\"><h1>Icon</h1><h1>Test</h1></div><nav style=\"display: flex; flex-direction: row; gap: 1rem;\"><a>Home</a><a>About</a></nav></header> "
+      "Code": "<header style=\"display: flex; flex-direction: row; padding: 8px; box-sizing: border-box; justify-content: space-between; align-items: center; color:var(--text1); \"><div style=\"display: flex; flex-direction: row; gap: 1rem;\"><h1>Icon</h1><h1>Test</h1></div><nav style=\"display: flex; flex-direction: row; gap: 1rem; color:var(--1st);\"><a>Home</a><a>About</a></nav></header> "
     },
     "Modern": {
-      "Code": "<header style=\"display: flex; flex-direction: row; padding: 8px; box-sizing: border-box; justify-content: space-between; align-items: center;\"><div style=\"display: flex; flex-direction: row; gap: 1rem;\"><h1>Icon</h1></div><nav style=\"display: flex; flex-direction: row; gap: 1rem;\"><a>Home</a><a>About</a></nav></header> "
+      "Code": "<header style=\"display: flex; flex-direction: row; padding: 8px; box-sizing: border-box; justify-content: space-between; align-items: center;\"><div style=\"display: flex; flex-direction: row; gap: 1rem;\"><h1>Icon</h1></div><nav style=\"display: flex; flex-direction: row; gap: 1rem; color:var(--1st);\"><a>Home</a><a>About</a></nav></header> "
     }
   },
   "Bio": {
